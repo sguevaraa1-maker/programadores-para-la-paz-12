@@ -1,0 +1,25 @@
+Entidad: Causa
+
+Campos:
+- id
+- titulo
+- descripcion
+- fecha
+
+Propósito:
+Almacena las causas comunitarias creadas por los ciudadanos.
+Permite que otros usuarios puedan verlas y apoyarlas.
+
+
+Entidad: Apoyo
+
+Campos:
+- id
+- causa_id
+- nombre
+- fecha
+
+Propósito:
+Registra cada apoyo recibido por una causa.
+Permite contar cuántas personas respaldan cada causa
+y generar la petición formal cuando se alcanza el objetivo.

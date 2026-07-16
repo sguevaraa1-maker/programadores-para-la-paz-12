@@ -1,0 +1,23 @@
+Flujo del sistema "Petición en 3 Clics":
+
+1. Un ciudadano entra a la plataforma y crea una causa comunitaria
+   con título, descripción y fecha.
+
+2. La causa queda registrada en la base de datos y es visible
+   para todos los usuarios de la plataforma.
+
+3. Otros ciudadanos pueden ver la causa y presionar el botón
+   de apoyo para expresar su respaldo.
+
+4. El sistema cuenta automáticamente los apoyos recibidos
+   y actualiza el contador en tiempo real.
+
+5. Cuando la causa alcanza un número de apoyos definido,
+   el sistema genera un documento PDF con la petición formal.
+
+6. El PDF puede ser descargado y presentado ante las autoridades
+   como evidencia del respaldo comunitario.
+
+7. n8n envía una notificación automática a Telegram informando
+   que la petición está lista para ser entregada.
+

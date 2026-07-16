@@ -1,0 +1,20 @@
+Automatización usando n8n y Telegram:
+
+Evento que activa la automatización:
+Una nueva causa es registrada en la plataforma por un ciudadano.
+
+Mensaje que se envía a Telegram:
+"Nueva causa creada en la plataforma. Ingresa al sistema para revisarla."
+
+Segundo evento:
+La causa alcanza el número de apoyos necesario para generar la petición.
+
+Mensaje:
+"Una petición comunitaria ha alcanzado su meta de apoyos. El PDF está listo."
+
+Información que NO debe enviarse por seguridad:
+- Cédulas o documentos de identidad.
+- Números de teléfono o direcciones personales.
+- Contraseñas o tokens de acceso.
+- Comentarios sensibles de los ciudadanos.
+- Cualquier dato que permita identificar a una persona específica.

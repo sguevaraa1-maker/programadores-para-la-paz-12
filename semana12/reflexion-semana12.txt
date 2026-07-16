@@ -1,0 +1,13 @@
+Durante este curso aprendí que la tecnología puede ser una herramienta poderosa
+para fortalecer la participación ciudadana y la organización comunitaria.
+Aprendí a crear servidores con Node.js y Express que permiten registrar y consultar
+reportes enviados por los ciudadanos de forma estructurada.
+También aprendí a usar Git y GitHub para guardar y publicar el trabajo de manera ordenada,
+lo que facilita la colaboración entre equipos.
+Comprendí la importancia de proteger los datos personales de los ciudadanos
+y de no exponer información sensible en plataformas públicas.
+Herramientas como n8n y Telegram permiten automatizar notificaciones
+y mantener a la comunidad informada en tiempo real sin mucho esfuerzo.
+Todo esto me mostró que con conocimientos básicos de programación
+es posible construir soluciones tecnológicas que ayuden a las comunidades
+a organizarse, reportar problemas y exigir respuestas de manera formal y documentada.
